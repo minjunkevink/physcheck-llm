@@ -1,0 +1,49 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://github.com/minjunkevink/physcheck-llm/data/schema.json",
+  "title": "PhysCheck example",
+  "type": "object",
+  "required": ["id", "category", "label", "nl_user", "bddl_user"],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9][a-z0-9_-]*$",
+      "description": "Stable unique identifier"
+    },
+    "category": {
+      "type": "string",
+      "enum": ["containment", "support", "occlusion", "irreversibility"]
+    },
+    "label": {
+      "type": "string",
+      "enum": ["feasible", "infeasible"]
+    },
+    "nl_user": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Natural-language scene + question for the model"
+    },
+    "bddl_user": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Symbolic prompt (State/Action style) parallel to nl_user"
+    },
+    "reasoning": {
+      "type": "string",
+      "description": "Gold explanation for the label"
+    },
+    "template_id": {
+      "type": "string",
+      "description": "Template or rule family identifier"
+    },
+    "label_source": {
+      "type": "string",
+      "enum": ["rule", "human", "hybrid"]
+    },
+    "rule_id": {
+      "type": "string",
+      "description": "Optional hand-crafted rule reference"
+    }
+  },
+  "additionalProperties": false
+}

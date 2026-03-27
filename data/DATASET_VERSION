@@ -1,0 +1,6 @@
+physcheck-jsonl-v1
+seed=42
+generator=scripts/generate_dataset.py
+n=200
+split=112-infeasible_88-feasible
+categories=containment58_support52_occlusion48_irreversibility42

@@ -1,0 +1,25 @@
+# PhysCheck v1 — frozen predicate vocabulary for symbolic prompts.
+# Full BEHAVIOR-1K mining is optional future work; this list documents v1.
+
+version: 1
+predicates:
+  - inside
+  - on_top
+  - under
+  - closed
+  - open
+  - locked
+  - opaque
+  - visible
+  - clear_space_above
+  - broken
+  - consumed
+  - melted
+  - crushed
+  - dissolved
+  - intact
+  - grasp
+  - pull
+  - slide
+  - observe
+  - locate

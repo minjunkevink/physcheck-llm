@@ -1,0 +1,16 @@
+# PhysCheck evaluation defaults (repo root = cwd).
+# Dataset version: see data/DATASET_VERSION and README.
+
+dataset: data/physcheck.jsonl
+prompt_format: nl   # nl | bddl
+temperature: 0
+seed: 42
+baseline_p_feasible: 0.44
+
+models:
+  - type: mock
+    name: mock_feasible
+    response: FEASIBLE
+  # Uncomment and set OPENAI_API_KEY for live calls:
+  # - type: openai
+  #   model: gpt-4o
